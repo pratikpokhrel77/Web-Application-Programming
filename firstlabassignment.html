@@ -1,0 +1,151 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Pratik Pokhrel | Computer Engineering Student</title>
+</head>
+<body>
+
+  <header id="top">
+    <h1>Pratik Pokhrel</h1>
+    <p>Third-year Computer Engineering student, curious about web development and problem solving.</p>
+    <nav>
+      <a href="#about">About</a> |
+      <a href="#education">Education</a> |
+      <a href="#interests">Interests</a> |
+      <a href="#contact">Contact</a>
+    </nav>
+  </header>
+
+  <main>
+
+    <section id="about">
+      <h2>About Me</h2>
+      <img src="C:\Users\Siuuuu\Desktop\Web lab\pratik.jpg" alt="Photo of Pratik Pokhrel" width="180">
+      <p>Namaste! I am Pratik, a computer engineering student from Nepal. I like turning ideas into small programs and I am now learning how websites are built from the ground up with HTML.</p>
+      <p>When I get stuck, I usually check the guides on <a href="https://www.w3schools.com/" target="_blank" rel="noopener">W3Schools</a> before asking for help.</p>
+
+      <h3>Quick facts</h3>
+      <p>Based in Kathmandu. Favourite subject this semester: Web Application Programming.</p>
+    </section>
+
+    <section id="education">
+      <h2>Education</h2>
+      <table border="1">
+        <thead>
+          <tr>
+            <th>Level</th>
+            <th>Institution</th>
+            <th>Year</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td>Bachelor in Computer Engineering</td>
+            <td>Advanced College of Engineering and Management</td>
+            <td>2023 - Present</td>
+          </tr>
+          <tr>
+            <td>Higher Secondary (+2)</td>
+            <td>Kathmandu Model College</td>
+            <td>2021 - 2023</td>
+          </tr>
+          <tr>
+            <td>School Leaving Certificate (SEE)</td>
+            <td>Radiant School</td>
+            <td>2021</td>
+          </tr>
+        </tbody>
+      </table>
+    </section>
+
+    <section id="interests">
+      <h2>Interests and Goals</h2>
+
+      <h3>What I enjoy</h3>
+      <ul>
+        <li>Playing cricket on weekends</li>
+        <li>Watching programming tutorials</li>
+        <li>Hiking around the hills</li>
+        <li>Trying out new mobile apps</li>
+      </ul>
+
+      <h3>What I want to achieve this semester</h3>
+      <ol>
+        <li>Create a clean personal website</li>
+        <li>Understand CSS and JavaScript basics</li>
+        <li>Submit every lab assignment on time</li>
+      </ol>
+    </section>
+
+    <section id="contact">
+      <h2>Get in Touch</h2>
+
+      <form action="#" method="post">
+
+        <p>
+          <label for="fullname">Full name:</label>
+          <input type="text" id="fullname" name="fullname" required>
+        </p>
+
+        <p>
+          <label for="email">Email address:</label>
+          <input type="email" id="email" name="email" required>
+        </p>
+
+        <p>
+          <label for="phone">Phone number (10 digits):</label>
+          <input type="tel" id="phone" name="phone" pattern="[0-9]{10}" maxlength="10" title="Please enter exactly 10 digits" required>
+        </p>
+
+        <fieldset>
+          <legend>Gender</legend>
+          <input type="radio" id="gender-male" name="gender" value="male">
+          <label for="gender-male">Male</label>
+          <input type="radio" id="gender-female" name="gender" value="female">
+          <label for="gender-female">Female</label>
+          <input type="radio" id="gender-other" name="gender" value="other">
+          <label for="gender-other">Other</label>
+        </fieldset>
+
+        <p>
+          <label for="program">Program of interest:</label>
+          <select id="program" name="program" required>
+            <option value="">-- Select --</option>
+            <option value="computer">Computer Engineering</option>
+            <option value="civil">Civil Engineering</option>
+            <option value="electrical">Electronics Engineering</option>
+          </select>
+        </p>
+
+        <fieldset>
+          <legend>Topics you like</legend>
+          <input type="checkbox" id="topic-web" name="topics" value="web">
+          <label for="topic-web">Web design</label>
+          <input type="checkbox" id="topic-data" name="topics" value="data">
+          <label for="topic-data">Data science</label>
+          <input type="checkbox" id="topic-security" name="topics" value="security">
+          <label for="topic-security">Cyber security</label>
+        </fieldset>
+
+        <p>
+          <label for="message">Your message:</label><br>
+          <textarea id="message" name="message" rows="5" cols="40"></textarea>
+        </p>
+
+        <p>
+          <button type="submit">Send</button>
+        </p>
+
+      </form>
+    </section>
+
+  </main>
+
+  <footer>
+    <p>&copy; 2026 Pratik Pokhrel | <a href="#top">Back to top</a></p>
+  </footer>
+
+</body>
+</html>
